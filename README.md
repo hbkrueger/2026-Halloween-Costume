@@ -4,4 +4,4 @@ I used an ESP32-S3, two micro servos, two LEDs, a breadboard, and a portable bat
 
 
 Short video demo:
-https://github.com/user-attachments/assets/bfa23621-5232-4884-b549-8db4c201d18f
+https://github.com/user-attachments/assets/5b8ea82f-bc43-428e-80ca-242084b6b06c
